@@ -560,6 +560,122 @@ http status code
 200
 
 
+1st week -> nodejs
+    -basics
+    -functions(normal,arrow)
+    -module & require
+    -call back function
+    -File handling
+    -creating server in nodejs
+    -exception handling
+    -async & await
+    -npm(node package manager)
+
+node
+  ->server side scripting
+  -> used to connect with backend server,file system,os
+  -> non blocking code(Async process)
+  -> inbuild js in browser
+
+
+ensure node installed in machine
+
+node --version
+npm --version
+
+npm install mongodb
+npm install nodemon
+running command
+node  filename.js
+
+if server running command
+nodemon filename.js
+
+
+basics in node
+
+variable declaration
+  
+  let  => can change the value of variable
+  var => can change the value of variable(deprecated)
+  const => can't change the value of variable
+
+
+-module & require
+
+module(file) => separate file for comman functions or variable
+
+exports => used to export function or variable from module 
+
+require => used to import functions or variable from the module
+
+
+2 files
+
+modules/math.js => supporting file
+
+main.js  => import the supporting file and use the functions
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2nd week -> expressjs
+3rd week -> mongodb queries
+4th week -> expressjs + mongodb(offline) or mongodb atlas(online)
+                         compass(ui tool check data both online and offline)
+         ->FastAPI
+5th week -> ReactJs
+6th week -> overall integration
+7th week -> advance level topics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
