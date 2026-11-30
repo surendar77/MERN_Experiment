@@ -657,9 +657,43 @@ main.js  => import the supporting file and use the functions
 
 
 
+callback function
+   -is a function that is passed as a arugument in another function and executed later inside that function
+
+
+one function calls another function after completing a particular task
+
+syntax:
+
+function first(name,second){
+   //statement
+   //second()
+}
+
+function second(){
+  //statement
+}
 
 
 
+document....("demo").addEventListener("click",function(){})
+
+
+File handling
+
+read file
+write file
+append file
+create directory
+remove directory
+delete the file
+
+
+synchro			async
+readFileSync()		readFile()
+writeFileSync()		writeFile()
+appendFileSync()	appendFile()
+unlinkSync()		unlink()
 
 
 
