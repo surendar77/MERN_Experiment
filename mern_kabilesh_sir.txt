@@ -695,7 +695,7 @@ writeFileSync()		writeFile()
 appendFileSync()	appendFile()
 unlinkSync()		unlink()
 
-
+existsSync => used to check wheather the file or folder is already exist or not
 
 
 
