@@ -708,11 +708,37 @@ existsSync => used to check wheather the file or folder is already exist or not
 
 
 
+01/12/2026
 
 
+Promise
+  -used to tell us the task will be completed or not
+  -pending,resolve,reject
+  -then,catch
+syntax:
+
+let mypromise=new Promise((resolve,reject)=>{});
+
+resolve() => if task is success
+reject() => if task is failed
+
+async/await
+    => in nodejs all the concepts or code will async
+    => which means non blocking code
+    => if any particular task should wait then can use async and wait
 
 
+async function fun_name(){
+ console.log("start");
+ await fs.readFile(...)
+ fs.readFile(...)
+ console.log("end");
+}
 
+start
+first fs data
+end
+second fs data read
 
 
 
