@@ -749,6 +749,20 @@ second fs data read
 
 
 
+02/12/2026
+
+server creation in nodejs
+
+npm install packagename 
+    => for particular project folder
+
+npm i -g packagename
+    => for entire system
+npm i -g nodemon
+
+for running
+
+nodemon index.js
 
 
 
@@ -756,14 +770,19 @@ second fs data read
 
 
 
+status code
+  200,300 => success
+  401 => forbitten or unauthorized
+  404 => not found
 
 
 
+in postman
 
+ new installation
 
-
-
-
+right side menu => without account
+right side menu => open lightweight postman
 
 
 
