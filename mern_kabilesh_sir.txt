@@ -789,10 +789,15 @@ right side menu => open lightweight postman
 
 
 
+GET  						POST
+data appear in url				Data send in req body
+collect data by req.url				req.on("data")
+uses URL and searchparams			uses URLSearchParams
+suitable for search forms			uses for secured datas
 
 
-
-
+req.on("data") => used to collect datas from form
+req.on("end")  => once the user submit button this method 
 
 
 
