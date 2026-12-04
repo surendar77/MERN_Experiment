@@ -570,6 +570,13 @@ http status code
     -exception handling
     -async & await
     -npm(node package manager)
+    -stream and buffer
+
+
+
+
+
+
 
 node
   ->server side scripting
@@ -827,11 +834,28 @@ req.on("end")  => once the user submit button this method
 
 
 
+stream and buffer
+   -huge data handling like images,audios,videos
+   -chunk by chunk(128mb)
 
 
 
+createReadableStream => used to read huge data
+
+readStream.on("data")
+readStream.on("end")
 
 
+
+createWritableStream => used to write data
+
+
+writeStream.write() => used to write the data
+writeStream.end() => write completed
+writeStream.on("finish") =>for represent completion message
+
+
+pipe() => it is used to write data from another file
 
 
 
