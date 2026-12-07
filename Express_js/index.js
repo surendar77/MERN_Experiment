@@ -2,7 +2,6 @@ let express=require('express');
 let app=express();
 let usersRoute=require('./routes/user');
 let adminsRoute=require('./routes/admin');
-
 app.use("/user",usersRoute);
 app.use("/admin",adminsRoute)
 
