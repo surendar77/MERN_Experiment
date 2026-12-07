@@ -861,6 +861,85 @@ pipe() => it is used to write data from another file
 
 
 
+ExpressJs
+
+-framework to build server,routes,middleware
+-easily to create server with less code
+
+
+npm install express
+
+npm init => to create package.json
+
+
+
+
+package.json
+
+http methods
+		   req,res
+app.get(routename,(callback fun))
+
+app.get("/login",
+
+app.post()
+
+extras methods
+
+app.use() => used to import external modules
+
+cors()
+
+app.listen()
+
+
+
+
+
+
+
+
+
+
+REST API
+ -Representative state Transfer
+
+user
+    localhost:5000/user/register  => post
+    user/login  => post
+    user/makeorder => post
+    user/profile  => get
+    user/updateprofile => put
+admin
+   admin/register
+   admin/login
+   admin/viewusers
+   admin/vieworder
+
+
+express.Router() => specially created for REST API
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
