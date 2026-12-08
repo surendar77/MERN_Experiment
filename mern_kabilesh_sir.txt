@@ -927,7 +927,23 @@ express.Router() => specially created for REST API
 
 
 
+req
+  ->parameters
+       localhost:5000/profile/:id/:name
+  ->query
+      localhost:5000/profile?id=101&name=ss
+  ->body
 
+
+body-parser
+
+  express.json() => used to collect input from UI
+
+
+res
+ ->send
+ ->json
+ ->redirect
 
 
 

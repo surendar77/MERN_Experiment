@@ -1,7 +1,11 @@
 let express=require('express');
 let app=express();
+//used to collect json data from UI
+app.use(express.json());
+
 let usersRoute=require('./routes/user');
 let adminsRoute=require('./routes/admin');
+
 app.use("/user",usersRoute);
 app.use("/admin",adminsRoute)
 
