@@ -947,6 +947,228 @@ res
 
 
 
+Mongodb
+ -NoSQL
+ -Bson(Binary JSON)
+
+
+SQL		NoSQL
+database	database
+table		collection
+row or record	document
+join		aggreate functions
+primary key	_id
+table format	JSON format
+
+
+mongodb download softwares
+  -mongodb community server download
+     -it is sw bundler(mongodb,mongodb compass)
+
+
+
+
+
+
+
+
+
+$gt
+$lt
+$gte
+$lte
+$eq
+$ne
+
+MongoDB:
+   -introduction
+      -its nosql database
+      -it was represented by tree structure
+      -no unique set of field names are there
+      -json format(key and value)
+
+sql		nosql
+table format	json format
+database	database
+tables		collections
+rows and cols	key and value
+record or row	document
+
+
+   -CRUD operations
+
+Note: open mongodb compass
+
+
+
+
+sample_db_d=>database name
+collections=>users,product
+CRUD
+
+create collection:
+   db.createCollection("students")
+ 
+
+Create
+Read
+Update
+Delete
+
+show dbs
+  => it will display all databases
+
+show collections
+   => it will display all tables in particular database
+
+use (databasename)
+   => used to switch from one db to another db
+
+console.clear()
+   => used to clear previous output in console screen
+
+db.createCollection("students")
+   => for creating new collection
+
+show tables
+   => check the outcome
+
+
+insert data
+
+{"name":"surendar","age":29}
+
+once created it will generated one id
+_id =>primary key
+
+insertOne()
+insertMany()
+
+#command for insert one document
+db["users"].insertOne({"name":"surendar","age":39})
+
+#for read all records or documents
+
+db["users"].find()
+  
+#insertmany
+db["users"].insertMany([{"name":"anu","age":20},
+ 	 {"name":"bala","age":22},
+	 {"name":"saran","age":25}])
+
+{
+  "rollno":101,
+  "skills":["C","python","MERN"],
+  "address":{"city":"hyd","pincode":500023}
+}
+
+
+
+https://tinyurl.com/vignan-cse-d-notes
+
+copy dataset from instructions notepad file in drive and paste it
+inside insertMany()
+
+db["students"].insertMany()
+
+Read:
+ 
+find() =>used to display all the records
+findOne() => used to display only one document
+
+db["students"].findOne({"gender":"Female"})
+
+
+#find(condition)=> used to display records based on condition
+
+db["students"].find({"department":"CSE"})
+
+#exercise:
+  display only male or female students
+
+
+
+select * from students where age>21
+
+#display records based on condition age >21
+db["students"].find({"age":{$gt:21}})
+
+#display records based on condition age >=21
+db["students"].find({"age":{$gte:21}})
+
+#try the same for <($lt) <=($lte)
+
+#Exercise: display one record based on age >21
+
+
+21/08/2026
+
+MongoDB -part II
+
+CRUD operations
+
+note: open mongodb compass & open mongodb shell for student_db table
+
+find(condition)
+   -projection concept
+        db.student_db.find({},{name:1,age:1})
+              - with id it will print
+        db.student_db.find({},{_id:0,name:1,age:1})
+              -without id it will print
+
+
+
+   -comparision
+       =>  ==($eq)
+ db.student_db.find({"age":{$eq:21}},{})
+     -without projection
+ db.student_db.find({"age":{$eq:21}},{_id:0,name:1,age:1,department:1})
+    -with projection
+
+
+,!=($ne),
+db.student_db.find({"age":{$ne:21}},{_id:0,name:1,age:1,department:1})
+
+
+$in,
+
+db.student_db.find({"department":{$in:["CSE","ECE","MECH"]}},{_id:0,name:1,department:1})
+
+
+$nin
+   -try it by yourself in place $in replace $nin
+
+
+   -logical
+ $and
+
+#syntax
+$and:[{},{}]
+
+#query
+db.student_db.find({$and:[{"department":"CSE"},{"city":"Chennai"}]},{_id:0,name:1,city:1})
+
+
+ $or
+
+
+dept=CSE and (city=chennai or marks>=65)
+
+$and:[{},{$or:[{},{}]}]
+
+
+
+both $and & $or
+
+db.student_db.find({$and:[{"department":"CSE"},{$or:[{"city":"Chennai"},{"marks":{$gte:65}}]}]},{_id:0,name:1})
+
+ $not
+
+db.student_db.find({"department":{$not:{$eq:"CSE"}}},{_id:0,name:1,department:1})
+
+
+
+
 
 
 
