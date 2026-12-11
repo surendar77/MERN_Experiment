@@ -1170,6 +1170,95 @@ db.student_db.find({"department":{$not:{$eq:"CSE"}}},{_id:0,name:1,department:1}
 
 
 
+11/12/2026
+
+updateOne
+
+ updateOne({condition or primary field},{$set:{field to update}})
+updateMany
+$inc
+$unset  => delete one particular key and value
+deleteOne => it deletes entire record
+deleteMany
+
+#update
+
+updateOne()
+updateMany()
+
+$set
+
+db.student_db.updateOne({"studentId":"STU002"},{$set:{"city":"hyd"}})
+
+db.student_db.updateMany({"department":"CSE"},
+              {$set:{"year":2}})
+
+
+#Exercise:
+1.fetch records department:cse and age>=21 and marks>60
+2.fetch records department:IT  or marks>=65
+3.update all IT department feespaid:yes
+4.fetch all records inbetween age 22 to 24
+
+
+
+20/08/2026
+
+MongoDB part-III
+  -CRUD opertions(remaining topics)
+
+1.how to add new key and value by update
+             
+   db.student_db.updateMany({},{$set:{"status":"active"}})
+
+
+2.projection(need to display particular cols)
+
+db.student_db.find({},{name:1,department:1})
+
+db.student_db.find({},{_id:0,name:1,department:1})
+
+
+$inc operator
+
+db.student_db.updateOne({"studentId":"STU010"},{$inc:{"age":1,"year":1}})
+
+
+#exercise:
+
+inc year by 1 for all CSE students
+
+
+$unset
+
+db.student_db.updateOne({"studentId":"STU009"},{$unset:{"email":""}})
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.delete operations
+    -deleteOne
+
+db.student_db.deleteOne({"studentId":"STU007"})
+
+db.student_db.deleteOne({"_id":ObjectId('6a82cc257ff1b84d9c31be09')})
+
+
+    -deleteMany
+
+db.student_db.deleteMany({"department":"IT"})
+
 
 
 
