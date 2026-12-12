@@ -1263,6 +1263,127 @@ db.student_db.deleteMany({"department":"IT"})
 
 
 
+products.find().forEach(doc=>{JSON.Strigify(doc)})
+
+
+db.products.find({},{name:1,price:1}).forEach(doc=>{console.log(JSON.stringify(doc))})
+
+
+limit()
+count()
+sum()
+skip()
+
+
+db.products.find({},{name:1,price:1}).limit(4).forEach(doc=>{console.log(JSON.stringify(doc))})
+
+db.products.find({},{name:1,price:1}).skip(4).forEach(doc=>{console.log(JSON.stringify(doc))})
+
+
+
+$limit => aggregate function
+
+
+aggregate function
+   - to filter,match,group,sort,limit and extra function
+
+
+
+db.products.aggregate({agg fun1},{agg fun2},...)
+
+
+db.products.aggregate([{$match:{category:"Laptop"}}])
+
+db.products.aggregate([{$match:{category:"Laptop"}}]).forEach(doc=>console.log(JSON.stringify(doc)))
+
+
+
+db.products.find({category:"Laptop"},{name:1,price:1}).sort({price:1}).forEach(doc=>console.log(JSON.stringify(doc)))
+
+
+db.products.aggregate([{$match:{category:"Laptop"}},{$count:"total products"}])
+
+
+db.products.aggregate([{$group:{_id:"$category","total prod":{$sum:1}}}])
+
+
+db.products.aggregate([
+  {
+    $match:{"category":"Laptop"}
+  },
+  {
+   $sort:{"price":1}  
+  }
+]).forEach(doc=>print(JSON.stringify(doc)))
+
+
+db.products.aggregate([{$match:{category:"Laptop"}},
+                       {$sort:{price:1}},
+                       {$limit:2},
+                       {$project:{name:1,price:1}}
+                      ]).
+  forEach(doc=>console.log(JSON.stringify(doc)))
+
+
+
+
+db.products.aggregate([
+  {$group:{_id:"$category",
+          "totalproducts":{$sum:1},
+          "lowprice":{$min:"$price"}}}
+]).forEach(doc=>print(JSON.stringify(doc)))
+
+
+
+db.products.aggregate([
+  {$group:{_id:"$category",
+          "totalproducts":{$sum:1},
+          "products":{$push:
+          {"name":"$name","price":"$price","brand":"$brand"}}}}
+
+
+
+
+
+db.products.aggregate([
+  {$sort:{"price":1}},
+  {$group:{_id:"$category",
+           totalProduct:{$sum:1},
+           products:{$push:{name:"$name",brand:"$brand",price:"$price"}}
+          }}
+]).forEach(doc=>print(JSON.stringify(doc)))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
