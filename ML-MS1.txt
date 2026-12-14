@@ -1,0 +1,95 @@
+
+11/12/2026
+
+Today's topic
+
+Introduction to Machine Learning
+
+Current trending technologies
+AI -1956
+cloud computing
+cyber security
+ML - 1959
+Data science- 1962
+Deep Learning - 1965
+IOT -
+Big data
+
+2012 to 2014
+
+2012 - 3zb data in the entire world
+2014 - 37zb data in the entire world
+
+
+kb,mb,gb,tb,pb(peca byte),ob(octa byte),zb(zeta byte)
+
+
+
+Machine learning steps:
+
+1. collecting input
+2. preprocessing the input
+3. create a model(80% training and 20% testing)
+4. Train a model(80% of data)
+5. Test the model(res will be 0 to 1)
+6. predict the model (into the market)
+
+
+Types of machine Learning
+    -supervised Learning
+        -Labeled data
+    eg:
+      email spam validation
+         you won the lottery        spam
+         free mobile will offered   spam
+         bomb blast in parliment    spam
+         Good morning		    good
+  
+      student pass or fail
+   -unsupervised Learning
+        -unLabeled data
+     customer segmentation
+      land rate
+      fraud detection
+  
+
+required s/w for machine learning
+
+python 3.10 or higher
+pip (used to download packages)
+
+
+Visual studio code
+    -download visual studio code
+
+open cmd prompt
+
+python --version
+
+pip --version
+
+
+create new folder in desktop  => ML_exercises
+
+
+for download packages
+
+
+pip install package_name
+
+
+pip install pandas
+
+
+
+rollno   name
+101	a
+102     b
+
+
+
+
+
+
+
+
