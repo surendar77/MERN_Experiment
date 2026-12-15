@@ -1355,11 +1355,52 @@ db.products.aggregate([
 
 
 
+//sample
 
 
 
+$unwind => it is used to split the list values 
+
+db.products.aggregate([
+  {$unwind:"$tags"}
+]).forEach(doc=>print(JSON.stringify(doc)))
 
 
+$addFields => used to add new key & value based on condition
+
+$cond => used to write condition
+
+
+db.products.aggregate([
+  {
+    $addFields:
+    {productStatus:{
+      $cond:[
+       {$gte:['$price',50000]},
+      'premium',
+      'Regular']
+    }}
+  }
+]).forEach(doc=>print(JSON.stringify(doc)))
+
+
+
+//separate sub arrays in record
+
+
+db.products.aggregate([{$unwind:"$tags"}]).forEach(doc=>console.log(JSON.stringify(doc)))
+
+
+//
+
+
+db.products.aggregate([{
+  $addFields:{
+    "productstatus":{
+      $cond:[{$gte:["$price",50000]},'Premium','Regular']
+    }
+  }}
+]).forEach(doc=>console.log(JSON.stringify(doc)))
 
 
 
