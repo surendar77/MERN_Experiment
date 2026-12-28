@@ -93,3 +93,133 @@ rollno   name
 
 
 
+12/12/2026
+
+Today's topic:
+   -Data frame exercises
+
+
+open visual studio code
+
+
+rollno	name	dept	mark	DOB
+101	a	IT	54	2002-12-06
+102	b	AIML	67	2001-07-25
+103	c	AIML	33	2002-06-16
+104	d	IT	78	2003-08-24
+105	e	CSE	56	2002-11-05
+
+
+multiple conditions
+
+and  => &
+or   => |
+not  => ~
+
+df[(1st) & ( (2nd) | (3rd) )]
+
+
+
+
+
+
+
+
+
+
+create dataframe for employees with following fields
+
+empno  empname  gender  dept salary doj
+101	a	Female	IT   25000  2000-12-08	
+
+create 5 records
+
+1.filter employees of IT and female emp and salary>=20000
+2.filter the employees joining year is 2000
+3.with emp salary add +5000 for each emp and create new column as tot_sal
+
+
+
+
+
+
+
+
+14/12/2026
+
+Data preprocessing
+    -Read CSV files
+    -process the data
+    -write output into csv files
+
+
+
+Go to browser
+
+  search for download 
+
+github desktop
+
+  1. create new project in local and online github
+  2. already local project available deploy in online github
+  3.already online github available then clone into local
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+29/12/2026
+
+Today's topic:
+
+creating virtual env in local machine and activate
+statistical learning
+problems with data
+split data for training and testing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

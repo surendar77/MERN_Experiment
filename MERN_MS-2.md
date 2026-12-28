@@ -28,19 +28,19 @@ web architecture(full stack)
 
 \-two-tier
 
-&#x20;  -can create web app and mobile app separately
+  -can create web app and mobile app separately
 
-&#x20;  -frontend-backend
+  -frontend-backend
 
-&#x20;  -database
+  -database
 
-\-three-tier
+-three-tier
 
-&#x20;  -frontend (presentation layer)
+  -frontend (presentation layer)
 
-&#x20;  -backend server (business logic layer)
+  -backend server (business logic layer)
 
-&#x20;  -backend database (data layer)
+  -backend database (data layer)
 
 
 
@@ -100,15 +100,15 @@ UI		server		framework	database
 
 React		python		FastAPI		MySQL/mongodb\*
 
-&#x20;   -AI or ML related application
+   -AI or ML related application
 
 React		Java		Springboot	MySQL/mongodb\*\*\*
 
-&#x20;  -For secured applications
+  -For secured applications
 
 React		Nodejs		ExpressJS	MySQL/mongodb\*\*
 
-&#x20;   -Lasy to learn same programming language
+   -Lasy to learn same programming language
 
 Flutter		any one combination of backend
 
@@ -128,9 +128,9 @@ git commit -m "first commit"
 
 
 
-&#x20;git config --global user.email "surenc1690@gmail.com"
+git config --global user.email "surenc1690@gmail.com"
 
-&#x20;git config --global user.name "surendar77"
+git config --global user.name "surendar77"
 
 git config --global --list
 
@@ -140,21 +140,21 @@ git branch -M main
 
 git remote add origin https://github.com/surendar77/MERN-Frontend-MS2.git
 
-&#x20;  -replace with your github command
+  -replace with your github command
 
 git push -u origin main
 
-&#x20;  -it will ask for authentication
+  -it will ask for authentication
 
 
 
 if error
 
-&#x20; -Give the below cmd
+ -Give the below cmd
 
-&#x20;git commit -m "sec commit"
+git commit -m "sec commit"
 
-&#x20;git push -u origin main
+git push -u origin main
 
 
 
@@ -180,31 +180,31 @@ Basic html coding
 
 <html>
 
-&#x20; <head>
+ <head>
 
-&#x20;    //information about website
+    //information about website
 
-&#x20;    title
+    title
 
-&#x20;    external files(css,js)
+    external files(css,js)
 
-&#x20;    SEO concepts    
+    SEO concepts    
 
-&#x20; </head>
+ </head>
 
-&#x20; <body>
+ <body>
 
-&#x20;     web components of particular page
+     web components of particular page
 
 
 
-&#x20;  <script>
+  <script>
 
-&#x20;    //used to write internal script for the particular page
+    //used to write internal script for the particular page
 
-&#x20;  </script>
+  </script>
 
-&#x20; </body>
+ </body>
 
 </html>
 
@@ -280,7 +280,7 @@ Most comman html tags
 
 <pre></pre> 
 
-&#x20;  -used to display as formatted given
+  -used to display as formatted given
 
 <b> => bold
 
@@ -289,6 +289,163 @@ Most comman html tags
 <strong> => like bold only
 
 <i> => italic
+
+
+14/12/2026
+
+Today's topic:
+
+html tags:
+
+<a> => used to redirect from one html page to another html page
+  attributes
+      -href=> which file need to redirect
+      -target => represent in new tab
+
+
+
+   -List 
+      -unordered list
+          <ul>
+      -ordered list
+          <ol>
+    <li>
+
+
+<ul type="disc">
+  <li>..  </li>
+  <li>..  </li>
+  ....
+</ul>
+
+
+1.UG
+   *B.E
+      I.AIML
+      II.CSE
+2.PG
+   a.M.Tech
+       1.IT
+       2.CSE
+
+
+
+
+
+
+
+
+
+
+table
+
+<table>
+<th> => table head
+<tr> => table row
+<td> => table data
+
+
+rollno	name	dept	sec
+101	a	AIML	2
+102	b	CSE	2
+103	c	AIML	1
+
+<br/>
+  => break tag to make new line
+
+
+<table>
+   <tr>
+    <th>rollno</th>
+    <th>name</th>
+     ...
+     ...
+   </tr>
+   <tr>
+     <td>101</td>
+     <td>a</td>
+     ...
+     ...
+   </tr>
+
+</table>
+
+
+
+<img>
+  -used to display the image
+  
+src => source(path) of the image
+width,height
+
+
+download user icon related image
+
+paste it in bytexl platform
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+24/12/2026
+
+MERN
+
+  -Form tag in html
+
+Instructions
+    -login bytexl and open workspace in nimbus
+    -open mern_frontend workspace
+    -create new file form_exp.html
+
+
+
+
+
+
+
+
+
+
+<form> </form>  => used to collect inputs from user and submit
+                => collection of input components
+
+
+<input>  => used to collect different format of inputs
+   => type   => what type of input should be collect
+   => value  => used to display default value on loading itself
+   => placeholder => watermark for user to understand what need to enter
+   => name => used to represent the key for your value
+
+<select> => used to choose option amoung multiple options
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
