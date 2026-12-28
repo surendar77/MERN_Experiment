@@ -1445,20 +1445,28 @@ routes:
       localhost:3000/api/admin/deleteuser
 
 user_collection
-     role
-     username
-     password
-     userid
-
+     
+     name String
+     email String   unique
+     password String
+     role String ["HR","Emp","Admin"]
 
 task_collection
-     taskid
      taskname
      taskdesc
      taskdatetime
      assignedTo
      assignedBy
      status
+
+
+todo
+   todoname
+   tododesc
+   tododate
+   todotime
+   todopriority
+
 
 
 
@@ -1476,10 +1484,14 @@ task_collection
 
 
 
+mongodb://localhost:27017/todoapp
 
 
+package required: mongoose
 
 
+Creating schema
+   ->create collection fields with rules or validation
 
 
 
