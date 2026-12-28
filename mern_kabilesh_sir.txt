@@ -1414,6 +1414,105 @@ db.products.aggregate([{
 
 
 
+28/12/2026
+
+
+HR based Todo application
+
+roles:
+  employee
+  hr
+  admin
+
+routes:
+  users:
+      localhost:3000/api/users/register  post
+      localhost:3000/api/users/login	 post
+      localhost:3000/api/users/profile   get
+      localhost:3000/api/users/updateprofile put 
+  employee:
+      localhost:3000/api/emp/viewtasks  get
+      localhost:3000/api/emp/updatetask 
+  hr:
+      localhost:3000/api/hr/viewemployees
+      localhost:3000/api/hr/assigntask
+      localhost:3000/api/users/viewtasks
+  admin:
+      localhost:3000/api/admin/viewtasks
+      localhost:3000/api/admin/viewemployee
+      localhost:3000/api/admin/viewhr
+      localhost:3000/api/admin/freezeuser
+      localhost:3000/api/admin/deleteuser
+
+user_collection
+     role
+     username
+     password
+     userid
+
+
+task_collection
+     taskid
+     taskname
+     taskdesc
+     taskdatetime
+     assignedTo
+     assignedBy
+     status
+
+
+
+
+1.Create server using expressjs
+2.packages=>express,mongoose,bcrypt
+3.creating the routes=> users,emp,hr,admin
+4.mongodb database connectivity code in index.js
+5.creating the models => users_collection,task_collection
+6.in model create mongoose schema with all fields in the collection
+7.after creating schema perform CRUD operations in route files
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
