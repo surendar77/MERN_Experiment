@@ -31,7 +31,7 @@ userroute.post("/login",async(req,res)=>{
     res.send({"msg":"user not found"})
     }
 })
-
+//work => findOne(pass id)
 userroute.get("/profile",(req,res)=>{
     res.send("profile route called")
 })
