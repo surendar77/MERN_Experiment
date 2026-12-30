@@ -1544,6 +1544,19 @@ emp2
 
 
 
+vite
+  -used to choose UI framework in js and programming language
+
+
+
+for download react app
+
+npm create vite@latest  todoapp
+
+
+
+
+
 
 
 

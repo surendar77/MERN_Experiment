@@ -32,7 +32,19 @@ adminroute.get("/dashboard",async(req,res)=>{
 
     }
 
+})
 
+adminroute.get("/viewusers",async(req,res)=>{
+    let filter={}
+    if(req.query.role){
+        filter.role=req.query.role
+    }
+    if(req.query.status){
+        filter.status=req.query.status
+    }
+    //filter={role:EMP}
+    let result=await users_sch.find(filter)
+    res.send(result)
 })
 
 
