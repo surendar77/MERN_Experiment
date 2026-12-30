@@ -9,6 +9,11 @@ let userSchema=mongoose.Schema({
     role:{
         type:String,
         enum:["HR","EMP","Admin"]
+    },
+    status:{
+        type:String,
+        enum:["active","inactive"],
+        default:"active"
     }
     
 })
