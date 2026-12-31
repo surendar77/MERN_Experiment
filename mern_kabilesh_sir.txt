@@ -1555,6 +1555,43 @@ npm create vite@latest  todoapp
 
 
 
+for running react app
+
+
+npm run dev
+
+
+
+SPA
+  -Single page Application
+
+
+
+npm install react-router-dom
+
+
+BrowserRouter  => enable routing in website
+
+Routes  => contains multiple routes
+
+Route => maps a URL to a component
+
+Link =>navigates btwn components
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
