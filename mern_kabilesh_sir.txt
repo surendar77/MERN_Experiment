@@ -1582,14 +1582,36 @@ Link =>navigates btwn components
 
 
 
+Basic variable declaration and display in html
+
+props & state
+
+
+for display variable => {}
+for using looping or conditional  => {%  %}
+
+
+props:
+  used to pass data from parent component to child component
+  props is read-only
+  pass data from parent to child only
+  props can contain strings,number,arrays,objects and functions
+
+App.jsx => Home.jsx
+
+props desctructing
+  instead of using props.name or props.salary => {name,salary}
 
 
 
+Event handling
+  -process of performing an action when user interacts with app
 
 
-
-
-
+html		react
+onclick		onClick
+onchange	onChange
+onsubmit	onSubmit
 
 
 
